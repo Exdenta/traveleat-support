@@ -6,6 +6,8 @@ ingredients, EU-14 allergens, dietary types and nutrition estimates.
 
 *Formerly released as Nomads Eat. Same app, same account — new name.*
 
+![Travel Eat app: scan a menu, then see analyzed dishes with photos, ingredients, dietary filters, allergens and nearby restaurants](./docs/assets/app-showcase.jpg)
+
 ## Get help
 
 -   **Email**: [support@traveleat.app](mailto:support@traveleat.app)

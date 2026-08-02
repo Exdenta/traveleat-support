@@ -12,6 +12,8 @@ pescetarian) and a photo of what it actually looks like.
 - **App Store**: [Travel Eat — Menu Scanner](https://apps.apple.com/us/app/nomads-eat-menu-scanner/id6504732837)
 - **Website**: [traveleat.app](https://traveleat.app)
 
+![Travel Eat app: scan a menu, then see analyzed dishes with photos, ingredients, dietary filters, allergens and nearby restaurants](./docs/assets/app-showcase.jpg)
+
 ---
 
 ## Support
