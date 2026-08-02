@@ -1,6 +1,8 @@
-# Nomads Eat - Frequently Asked Questions
+# Travel Eat - Frequently Asked Questions
 
-Welcome to the Nomads Eat FAQ! Here you'll find answers to common questions about using the app.
+Welcome to the [Travel Eat](https://traveleat.app) FAQ! Here you'll find answers to common questions about using the app.
+
+*Travel Eat was formerly released as Nomads Eat. Same app, same account — new name.*
 
 ## Contents
 - [Getting Started](#getting-started)
@@ -8,13 +10,17 @@ Welcome to the Nomads Eat FAQ! Here you'll find answers to common questions abou
 - [Troubleshooting & Common Issues](#troubleshooting--common-issues)
 - [Account & Data](#account--data)
 - [Subscription & Premium Features](#subscription--premium-features)
+- [Developers & API](#developers--api)
 
 ---
 
 ## Getting Started
 
-### Q: What is Nomads Eat?
-**A:** Nomads Eat is an app designed to help travelers understand menus in foreign languages. You can take a photo of a menu, and the app will automatically recognize the dishes, translate them into your preferred language, and even will try to find pictures to show you what the food looks like.
+### Q: What is Travel Eat?
+**A:** Travel Eat is an app designed to help travelers understand menus in foreign languages. You can take a photo of a menu, and the app will automatically recognize the dishes, translate them into your preferred language, break them down into ingredients with EU-14 allergen labels and a dietary type (vegan / vegetarian / pescetarian), and will try to find pictures to show you what the food looks like.
+
+### Q: Why did the app change its name from Nomads Eat?
+**A:** We rebranded to **Travel Eat** to match our website, [traveleat.app](https://traveleat.app). Nothing else changed — your account, saved menus and subscription carry over exactly as they were. You may still see the old name in some App Store listings while the change rolls out.
 
 ### Q: How do I get started?
 **A:** It's simple!
@@ -73,14 +79,14 @@ Welcome to the Nomads Eat FAQ! Here you'll find answers to common questions abou
 **A:** On the main "History" screen where all your menus are listed, find the menu you want to delete. **Press and hold** on that menu item, and a confirmation dialog will appear asking if you're sure you want to delete it.
 
 ### Q: How do I delete my account?
-**A:** To request the deletion of your account and all associated data, please contact our support team. You can find a "Contact Us" or "Support" option within the app's Settings menu.
+**A:** To request the deletion of your account and all associated data, please contact our support team at [support@traveleat.app](mailto:support@traveleat.app). You can also find a "Contact Us" or "Support" option within the app's Settings menu.
 
 ---
 
 ## Subscription & Premium Features
 
 ### Q: What is the difference between the free and premium versions?
-**A:** The free version of Nomads Eat allows you to try out all the core features with a limited number of menu recognitions per day. Our Premium subscription unlocks **unlimited menu recognitions**, ensuring the app is always ready to help, no matter how many new restaurants you visit.
+**A:** The free version of Travel Eat allows you to try out all the core features with a limited number of menu recognitions per day. Our Premium subscription unlocks **unlimited menu recognitions**, ensuring the app is always ready to help, no matter how many new restaurants you visit.
 
 ### Q: How do I subscribe to Premium?
 **A:** You can subscribe by navigating to **Settings** and tapping on the "Subscription Status" or "Subscribe" button. This will open our secure subscription page where you can choose a plan. All payments are handled directly and securely by the Apple App Store or Google Play Store.
@@ -92,3 +98,21 @@ Welcome to the Nomads Eat FAQ! Here you'll find answers to common questions abou
 
 ### Q: I just subscribed, but the app still shows limits. What should I do?
 **A:** On the subscription page within our app, there is a **"Restore Purchases"** button. Tapping this will re-sync your app with the App Store or Play Store to validate your active subscription. If you still face issues, please ensure you are logged into the same Apple or Google account that you used to make the purchase.
+
+---
+
+## Developers & API
+
+### Q: Can I use the Travel Eat menu engine in my own product?
+**A:** Yes. The same pipeline the app runs on is published as public [Apify](https://apify.com) actors, so you can call it as an API — no Travel Eat account needed. Each comes in a **managed** flavour (no API keys, AI cost included) and a **BYO-keys** flavour (bring your own Gemini key, lower price).
+
+| Actor | What it does |
+|---|---|
+| [Google Maps Menu Scraper](https://apify.com/nomad-agent/google-maps-menu-scraper-managed) ([BYO keys](https://apify.com/nomad-agent/google-maps-menu-scraper)) | Google Maps place URL, place ID or name → the restaurant's full menu as structured dishes with prices, ingredients, EU-14 allergens and nutrition |
+| [AI Menu Parser](https://apify.com/nomad-agent/ai-menu-parser-managed) ([flat price](https://apify.com/nomad-agent/ai-menu-parser-flat), [BYO keys](https://apify.com/nomad-agent/ai-menu-parser)) | Menu photo URLs → one JSON record per dish: translated + original name, category, price, atomic ingredients with allergens, dietary type, nutrition, origin story |
+| [Dish Photo Matcher](https://apify.com/nomad-agent/dish-photo-matcher-managed) ([BYO keys](https://apify.com/nomad-agent/dish-photo-matcher)) | Food photos (or a Google Maps place) + your menu → `{photoUrl, dishName}` pairs matched by AI vision |
+
+They share one dish schema, so they chain: scrape a place's menu, then attach a real guest photo to every dish. Full details in the [README](../README.md#built-on-our-apify-actors).
+
+### Q: Is the allergen data safe to rely on?
+**A:** Treat it as guidance, not a medical guarantee. Allergens are inferred by AI from each dish's ingredients and reported with a confidence level — accurate enough to filter and shortlist, but always confirm with restaurant staff if you have a severe allergy.

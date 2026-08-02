@@ -1,8 +1,10 @@
-# Privacy Policy for Nomads.Eat
+# Privacy Policy for Travel Eat
 
-**Last Updated:** 15.06.2025
+**Last Updated:** 02.08.2026
 
-Welcome to Nomads.Eat ("we," "our," or "us"). We are committed to protecting your privacy. This Privacy Policy explains how we collect, use, disclose, and safeguard your information when you use our mobile application (the "App"). Please read this privacy policy carefully. If you do not agree with the terms of this privacy policy, please do not access the application.
+*Travel Eat was previously named Nomads.Eat. This update reflects the name change only; how we handle your data is unchanged.*
+
+Welcome to Travel Eat ("we," "our," or "us"). We are committed to protecting your privacy. This Privacy Policy explains how we collect, use, disclose, and safeguard your information when you use our mobile application (the "App"). Please read this privacy policy carefully. If you do not agree with the terms of this privacy policy, please do not access the application.
 
 ## 1. Information We Collect
 
@@ -70,5 +72,8 @@ We may update this Privacy Policy from time to time. We will notify you of any c
 
 If you have questions or comments about this Privacy Policy, please contact us at:
 
-**Nomads Eat Support**
-[nomads.eat@gmail.com](mailto:nomads.eat@gmail.com)
+**Travel Eat Support**
+[support@traveleat.app](mailto:support@traveleat.app)
+(the legacy address [nomads.eat@gmail.com](mailto:nomads.eat@gmail.com) still works)
+
+Website: [traveleat.app](https://traveleat.app)
