@@ -112,7 +112,7 @@ Welcome to the [Travel Eat](https://traveleat.app) FAQ! Here you'll find answers
 | [AI Menu Parser](https://apify.com/nomad-agent/ai-menu-parser-managed) ([flat price](https://apify.com/nomad-agent/ai-menu-parser-flat), [BYO keys](https://apify.com/nomad-agent/ai-menu-parser)) | Menu photo URLs → one JSON record per dish: translated + original name, category, price, atomic ingredients with allergens, dietary type, nutrition, origin story |
 | [Dish Photo Matcher](https://apify.com/nomad-agent/dish-photo-matcher-managed) ([BYO keys](https://apify.com/nomad-agent/dish-photo-matcher)) | Food photos (or a Google Maps place) + your menu → `{photoUrl, dishName}` pairs matched by AI vision |
 
-They share one dish schema, so they chain: scrape a place's menu, then attach a real guest photo to every dish. Full details in the [README](../README.md#built-on-our-apify-actors).
+They share one dish schema, so they chain: scrape a place's menu, then attach a real guest photo to every dish. Full details in the [README](https://github.com/Exdenta/traveleat-support#built-on-our-apify-actors).
 
 ### Q: Is the allergen data safe to rely on?
 **A:** Treat it as guidance, not a medical guarantee. Allergens are inferred by AI from each dish's ingredients and reported with a confidence level — accurate enough to filter and shortlist, but always confirm with restaurant staff if you have a severe allergy.

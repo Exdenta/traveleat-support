@@ -23,8 +23,10 @@ ingredients, EU-14 allergens, dietary types and nutrition estimates.
 
 The menu pipeline behind Travel Eat is published as public Apify actors —
 menu photos or a Google Maps place in, structured dishes with allergens and
-nutrition out. See the [README](./README.md#built-on-our-apify-actors) for
-the full lineup:
+nutrition out. See the
+[README](https://github.com/Exdenta/traveleat-support#built-on-our-apify-actors)
+for the full lineup, including the flat-price and bring-your-own-key
+variants:
 
 -   [Google Maps Menu Scraper](https://apify.com/nomad-agent/google-maps-menu-scraper-managed) — place → structured menu
 -   [AI Menu Parser](https://apify.com/nomad-agent/ai-menu-parser-managed) — menu photos → structured dishes
